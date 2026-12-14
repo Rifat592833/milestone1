@@ -1,0 +1,18 @@
+.header{
+  
+
+    justify-content: space-around;
+    list-style: none;
+    display: inline;
+
+}
+.footer{
+    border: 5px solid purple;
+    padding: 5px;
+    background-image: url("../images/img1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: gold;
+
+}
