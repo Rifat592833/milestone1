@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="CSS/day3-4.css">
 </head>
 <body>
-    <header>
+    <header class="header">
         <nav>
           <ul>
             <li>Home</li>
@@ -18,6 +18,108 @@
         </nav>
     </header>
     <main>
+     <section class="form">
+      <form action="">
+
+        <h2>Jamal Pitha Ghor</h2>
+        <label for="name">Name:</label>
+        <input type="text"><br><br>
+        <label for="email">Email:</label>
+        <input type="email"><br><br>
+
+        <fieldset>
+          <label for="">Employment Status</label>
+          <select name="" id="">
+
+            <option value="">Select One</option>
+            <option value="">Student</option>
+            <option value="">Employ</option>
+            <option value="">Businessman</option>
+            <option value="">Unemployed</option>
+
+          </select>
+        </fieldset>
+
+        <fieldset>
+          <legend>Pitha Info</legend>
+
+          <input type="radio" id="chitoi" name="pitha">
+          <label for="chitoi">Chitoi</label>
+
+          <input type="radio" id="vapa" name="pitha">
+          <label for="vapa">Vapa</label>
+
+          <input type="radio" id="malpowa" name="pitha">
+          <label for="chapki">Chapki</label>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Vorta Info</legend>
+
+          <input type="checkbox" id="sutki" name="vorta">
+          <label for="sutki">Sutki</label>
+          
+          <input type="checkbox" name="vorta" id="rosun">
+          <label for="rosun">Rosun</label>
+
+          <input type="checkbox" name="vorta" id="morich">
+          <label for="morich">Morich</label>
+
+        </fieldset>
+
+        <fieldset>
+          <legend>Text Area</legend>
+          <textarea  cols="50" role="40" id=""></textarea>
+        </fieldset><br><br>
+
+        <input type="submit">
+        <input type="reset" name="" id="" value="Clear">
+
+      </form>
+     </section>
+
+     <section>
+      <table class="table">
+        <caption>This is a Table</caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Month</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+         <tr>
+            <td>Rifat</td>
+            <td>26</td>
+            <td>100</td>
+            <td>1500</td>
+         </tr>
+         <tr>
+            <td>Sumon</td>
+            <td>28</td>
+            <td>90</td>
+            <td>1000</td>
+         </tr>
+         <tr>
+            <td>Sagor</td>
+            <td>27</td>
+            <td>150</td>
+            <td>1400</td>
+         </tr>
+
+        </tbody>
+        <tfoot>
+         <tr>
+          <td colspan="2">Total</td>
+          <td>340</td>
+          <td>3400</td>
+         </tr>
+        </tfoot>
+      </table>
+     </section>
 
     </main>
     <footer>
